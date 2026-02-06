@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBC News in Telegram</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Disappearing Header -->
+    <header id="appHeader">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/BBC_News_2019.svg/1200px-BBC_News_2019.svg.png" alt="BBC News" class="bbc-logo">
+    </header>
+
+    <!-- Category Tabs -->
+    <nav class="category-tabs">
+        <button class="tab-btn active" data-feed="world">World</button>
+        <button class="tab-btn" data-feed="top-stories">Top Stories</button>
+        <button class="tab-btn" data-feed="business">Business</button>
+        <button class="tab-btn" data-feed="technology">Technology</button>
+    </nav>
+
+    <!-- News Feed Container -->
+    <main class="news-container" id="newsContainer">
+        <div class="loader"><i class="fas fa-spinner fa-spin"></i> Loading news...</div>
+    </main>
+
+    <!-- Animated Telegram Join Button -->
+    <a href="https://t.me/BBC_news_eng" target="_blank" class="telegram-join-pill" id="tgPill">
+        <i class="fab fa-telegram-plane"></i>
+        <span class="pill-text">Join Channel</span>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+</html>
